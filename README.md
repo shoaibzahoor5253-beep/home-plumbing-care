@@ -1,3 +1,4 @@
+<a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
 # Home Plumbing Care – Leak & Maintenance Planner
 
 > **Free home plumbing maintenance planner and leak tracker with checklists, reminders, and repair history.**
