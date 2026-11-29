@@ -1972,6 +1972,60 @@ body {
   color: var(--color-primary);
 }
 
+/* Footer Badges Row */
+.footer-badges-row {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem 1.25rem;
+  width: 100%;
+}
+
+.footer-badges {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 1.25rem;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  padding-bottom: 0.5rem;
+}
+
+.footer-badges > * {
+  flex-shrink: 0;
+}
+
+.footer-badges > a {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-badges > span {
+  display: inline-block;
+}
+
+.footer-badges img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.footer-badges::-webkit-scrollbar {
+  height: 6px;
+}
+
+.footer-badges::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.footer-badges::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
 .footer-bottom {
   border-top: 1px solid var(--color-border);
   background: #fafbfc;
